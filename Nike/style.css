@@ -1,0 +1,271 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+    /* Use Poppins font */
+}
+
+html,
+body {
+    display: grid;
+    height: 100%;
+    place-items: center;
+    background: #171717;
+    /* Dark background color */
+}
+
+.container {
+    position: relative;
+    width: 1260px;
+    height: 580px;
+    /* Fixed size container */
+}
+
+.wrapper {
+    width: 860px;
+    height: 460px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    /* Center the wrapper */
+    background: #000;
+    /* Black background */
+    border-radius: 20px;
+    /* Rounded corners */
+    box-shadow: 10px 10px 25px #00000044, -10px -10px 25px #00000044;
+    /* Box shadow for depth */
+}
+
+.circle {
+    position: absolute;
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    /* Circular shape */
+    background: linear-gradient(to bottom, #ff3700, #171717);
+    /* Gradient background */
+}
+
+/* Positioning individual circles */
+.circle:nth-of-type(1) {
+    left: 150px;
+    bottom: 20px;
+}
+
+.circle:nth-of-type(2) {
+    right: 140px;
+    top: 20px;
+}
+
+.header {
+    width: 100%;
+    height: 40px;
+    margin-top: 20px;
+    display: flex;
+    color: #fff;
+    border-bottom: 1px solid #ffffff47;
+    /* Bottom border for header */
+}
+
+.header .logo {
+    font-size: 20px;
+    text-transform: uppercase;
+    /* Uppercase text */
+    margin-left: 60px;
+    margin-right: 40px;
+    font-weight: 600;
+    /* Bold text */
+}
+
+.logo img {
+    width: 40px;
+    height: 15px;
+    /* Logo image size */
+}
+
+.header ul {
+    display: flex;
+    position: absolute;
+    right: 30px;
+    /* Position the navigation menu */
+}
+
+.header ul li {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    padding: 7px 20px;
+    /* Padding for menu items */
+    cursor: pointer;
+    font-weight: 400;
+    /* Normal weight */
+    text-transform: uppercase;
+    /* Uppercase text */
+    font-size: 10px;
+    /* Small font size */
+    letter-spacing: 1px;
+    /* Spacing between letters */
+}
+
+ul li input {
+    border: 0;
+    outline: none;
+    background: #000;
+    border: 1px solid #ffffff2f;
+    /* Border styling */
+    border-radius: 25px;
+    color: #fff;
+    font-size: 10px;
+    /* Small font size */
+    padding: 10px 15px;
+}
+
+.btn {
+    background-color: #d400ff;
+    /* Button background color */
+    border-radius: 30px;
+    /* Rounded corners */
+}
+
+.section1 {
+    position: absolute;
+    top: 150px;
+    left: 70px;
+    color: #fff;
+    width: 330px;
+    /* Fixed width for section 1 */
+}
+
+.section1 h2 {
+    font-size: 34px;
+    /* Heading size */
+}
+
+.section1 span {
+    text-transform: uppercase;
+    /* Uppercase text */
+    font-size: 12px;
+    /* Small font size */
+    font-weight: 500;
+    /* Medium weight */
+    letter-spacing: 1px;
+    /* Spacing between letters */
+}
+
+.section1 p {
+    font-size: 10px;
+    /* Small font size */
+    font-weight: 300;
+    /* Light weight */
+    line-height: 20px;
+    /* Line height */
+    letter-spacing: 1px;
+    /* Spacing between letters */
+}
+
+.section1 .collection {
+    width: 300px;
+    height: 70px;
+    display: flex;
+    margin-top: 15px;
+    /* Collection of images */
+}
+
+.collection img {
+    width: 90px;
+    height: 80%;
+    padding: 10px;
+    /* Padding for images */
+    rotate: -20deg;
+    /* Rotated images */
+    cursor: pointer;
+    transition: transform 0.3s ease-in-out;
+    /* Transition effect */
+}
+
+.collection img:hover {
+    transform: scale(1.1);
+    /* Scale up on hover */
+}
+
+.section1 button {
+    border: 0;
+    outline: 0;
+    background: #ff0000;
+    /* Button background color */
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 17px;
+    /* Rounded corners */
+    font-weight: 600;
+    /* Bold text */
+    font-size: 10px;
+    /* Small font size */
+    letter-spacing: 1px;
+    /* Spacing between letters */
+    text-transform: uppercase;
+    /* Uppercase text */
+    cursor: pointer;
+    margin-top: 10px;
+    /* Margin for the button */
+    transition: background 0.2s ease-in-out;
+    /* Transition effect */
+}
+
+.section1 button:hover {
+    background: #da0000;
+    /* Darker background on hover */
+}
+
+.section2 {
+    position: absolute;
+    top: 100px;
+    right: 0;
+    width: 400px;
+    /* Fixed width for section 2 */
+}
+
+.section2 .shoe-circle {
+    width: 320px;
+    height: 320px;
+    border-radius: 50%;
+    /* Circular shape */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: rgba(255, 0, 0, 0.257);
+    /* Transparent red background */
+}
+
+.sec-circle {
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    /* Circular shape */
+    background: linear-gradient(to bottom, red, #ffffff17);
+    /* Gradient background */
+}
+
+.sec-circle img {
+    width: 150%;
+    rotate: -30deg;
+    /* Rotated image */
+    margin-left: -80px;
+    /* Adjusted position */
+    transition: all 0.5s ease-in-out;
+    /* Transition effect */
+    cursor: pointer;
+}
+
+.sec-circle img:hover {
+    transform: scale(1.13);
+    /* Scale up on hover */
+    rotate: -35deg;
+    /* Rotate more on hover */
+}

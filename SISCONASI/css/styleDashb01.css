@@ -1,0 +1,180 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    /* margin: 0;
+    padding: 0; */
+}
+
+.container {
+    width: 95%;
+    margin: auto;
+    overflow: hidden;
+}
+
+header {
+    background: #0a6420;
+    color: #ffffff;
+    padding-left: 25px;
+    padding-right: 25px;
+    display: flex;
+    /* justify-content: space-between;*/
+    /*align-items: center;*/ 
+    justify-content: flex-end;
+}
+
+header .user-info {
+    display: flex; /* Use flexbox for items within user-info */
+    width: 100%;  /* Occupy full width of header */
+    justify-content: space-between; /* Distribute space between logo and other elements*/
+    align-items: center; /* Align items vertically */
+}
+header #logo {
+    height: 40px; /* Adjust height as needed */
+    margin-right: auto; /* Pushes logo to the left */
+}
+
+header .right-header-items { /* Style the new wrapper */
+    display: flex;
+    align-items: center; /* Align the welcome and button vertically */
+    gap: 10px; /* Add some space between the welcome message and the button */
+}
+
+/* .user-info {
+    display: flex;
+    align-items: center;
+} */
+
+.user-info span {
+    margin-right: 10px;
+}
+
+.user-info h3 {
+    color: rgb(190, 28, 7);
+    font-family:cursive ;
+    text-shadow: #ddd 0px 0px 10px;
+}
+
+.logout {
+    background-color: #e74c3c;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2); /* Initial box-shadow */
+    transition: box-shadow 0.3s ease; /* Add transition */
+    animation: pulse 1s infinite; /* Add animation */
+}
+
+.logout:hover {
+    background-color: #f9fcfa;
+    color: #054221;
+    transform: scale(1.05);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+    100% { transform: scale(1); }
+}
+
+.main-content {
+    display: flex;
+    margin-top: 20px;
+}
+
+.sidebar {
+    width: 200px;
+    background-color: #35424a;
+    color: white;
+    padding: 20px;
+}
+
+.sidebar h2 {
+    margin-bottom: 10px;
+    color: rgb(190, 28, 7);
+    text-shadow: #ddd 0px 0px 10px;
+}
+
+.sidebar ul {
+    list-style-type: none;
+    padding-left: 0;
+}
+
+.sidebar ul li {
+    margin-bottom: 10px;
+    transition: color 0.3s ease;
+    
+}
+
+.sidebar ul li a:hover {
+    color: #fafafa; /* Example - change to your desired hover color */
+    background-color: #d02111; /* Example - change as desired */
+    padding: 5px 10px;
+    border-radius: 10px;
+}
+
+.sidebar ul li a {
+    color: white;
+    text-decoration: none;
+}
+
+main.dashboard {
+    flex-grow: 1; /* Permite que el main ocupe el espacio restante */
+    padding: 20px;
+    background-color: white;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.kpi-panel {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.kpi-item {
+    background-color: #e7e7e7;
+    padding: 20px;
+    border-radius: 5px;
+    text-align: center;
+    flex-basis: 30%;
+}
+
+.charts, .data-table, .notifications {
+    margin-bottom: 20px; 
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse; 
+}
+
+th, td {
+    padding: 10px; 
+    text-align:left; 
+    border-bottom :1 px solid #ddd; 
+} 
+
+th { 
+    background-color:#35424a; 
+    color:white; 
+} 
+
+footer { 
+    text-align:center; 
+    padding-left: 25px;
+    padding-right: 25px;
+    display: flex;
+    justify-content: space-between;
+    background-color:#0a6420; 
+    color:white; 
+} 
+
+footer .user-info {
+    display: flex; /* Use flexbox for items within user-info */
+    width: 100%;  /* Occupy full width of header */
+    justify-content: space-between; /* Distribute space between logo and other elements*/
+}

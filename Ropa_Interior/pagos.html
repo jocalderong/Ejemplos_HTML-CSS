@@ -1,0 +1,104 @@
+﻿<!DOCTYPE html>
+<html lang="es-CO">
+<head>
+  <meta charset="UTF-8">
+  <title>PÃ¡gina de Pagos</title>
+  <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+    <nav>
+        <li class="iniciover"> <a href="Index.html">Inicio</a></li>
+        <li class="incio_logo"><img  src="image/inicio.png" alt="" width="35px" height="25px"></li>
+        <li class="iniciover"><a href="contacto.html">Contacto</a></li>
+        <li class="incio_logo"> <img src="image/contacto.png" alt="" width="35px" height="25px"></li>
+        <li class="iniciover"><a href="ventas.html">Ventas</a></li>
+        <li class="incio_logo"> <img src="image/ventas.png" alt="" width="35px" height="25px"></li>
+        <li class="iniciover"><a href="carrito.html">Carrito de Compra</a></li>
+        <li class="incio_logo"> <img src="image/carrito-de-compras.png" alt="" width="35px" height="25px"></li>
+          <a class="logos" href="https://www.facebook.com/"><i> <img src="https://www.flaticon.es/icono-gratis/whatsapp_3670051?term=whatsapp&page=1&position=2&origin=search&related_id=3670051"> </i></a>
+          <a class="logos" href="https://whatsapp.com/"><i><img src="image/whatsapp.png"></i></a>
+          <a  class="logos" href="https://www.instagram.com/"><i> <img src="image/instagram.png" ></i></a>
+		</div>
+    </nav>
+  <main>
+    <h1>PÃ¡gina de Pagos</h1>
+    <form>
+      <h2>Datos de Pago</h2>
+      <label for="nombre-tarjeta">Nombre en la Tarjeta:</label>
+      <input type="text" id="nombre-tarjeta" name="nombre-tarjeta">
+      <label for="numero-tarjeta">NÃºmero de Tarjeta:</label>
+      <input type="text" id="numero-tarjeta" name="numero-tarjeta">
+      <label for="fecha-expiracion">Fecha de ExpiraciÃ³n:</label>
+      <input type="text" id="fecha-expiracion" name="fecha-expiracion">
+      <label for="codigo-seguridad">CÃ³digo de Seguridad:</label>
+      <input type="text" id="codigo-seguridad" name="codigo-seguridad">
+      
+      <h2>MÃ©todo de Pago</h2>
+      <label for="metodo-pago">Selecciona un mÃ©todo de pago:</label>
+      <select id="metodo-pago" name="metodo-pago">
+        <option value="tarjeta">Tarjeta de CrÃ©dito</option>
+        <option value="pse">PSE</option>
+        <option value="nequi">Nequi</option>
+      </select>
+      
+      <h2>Datos de Pago Adicionales</h2>
+      <p>Si seleccionaste PSE o Nequi, ingresa los datos correspondientes:</p>
+      <label for="nombre-banco">Nombre del Banco:</label>
+      <input type="text" id="nombre-banco" name="nombre-banco">
+      <label for="numero-cuenta">NÃºmero de Cuenta:</label>
+      <input type="text" id="numero-cuenta" name="numero-cuenta">
+      <label for="tipo-cuenta">Tipo de Cuenta:</label>
+      <select id="tipo-cuenta" name="tipo-cuenta">
+        <option value="corriente">Corriente</option>
+        <option value="ahorros">Ahorros</option>
+
+        <input onclick="alert('en una horas te llegara informacio de nuestro producto y cuando se entregara')"type="submit" name="pagos1" id="pagos1" value="pagar">
+      </form>
+<!-- COPILOT_BACK_TO_GALLERY -->
+<style>
+  .copilot-back-home {
+    position: fixed;
+    right: 16px;
+    bottom: 16px;
+    z-index: 9999;
+    background: linear-gradient(135deg, #39a900, #2f8f00);
+    color: #ffffff;
+    text-decoration: none;
+    padding: 10px 14px;
+    border-radius: 999px;
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.24);
+    border: 1px solid rgba(255, 255, 255, 0.6);
+  }
+  .copilot-back-home:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.28);
+  }
+</style>
+<script>
+  (function () {
+    try {
+      var parts = window.location.pathname.replace(/\\/g, '/').split('/').filter(Boolean);
+      var idx = parts.findIndex(function (p) { return decodeURIComponent(p).toLowerCase() === 'ejemplos_html-css'; });
+      var href = '/galeria-ejemplos.html';
+
+      var link = document.createElement('a');
+      link.className = 'copilot-back-home';
+      link.href = href;
+      link.target = '_self';
+      link.textContent = 'Volver a ejemplos';
+      document.body.appendChild(link);
+    } catch (e) {
+      var fallback = document.createElement('a');
+      fallback.className = 'copilot-back-home';
+      fallback.href = '/galeria-ejemplos.html';
+      fallback.target = '_self';
+      fallback.textContent = 'Volver a ejemplos';
+      document.body.appendChild(fallback);
+    }
+  })();
+</script>
+</body>
+</html>

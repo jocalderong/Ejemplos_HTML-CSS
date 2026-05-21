@@ -1,0 +1,129 @@
+﻿<html lang="en" dir="ltr">
+   <head>
+      <meta charset="utf-8">
+      <title>Formulario de inicio de sesiÃ³n y registro en HTML | CodigoMaster</title>
+      <link rel="stylesheet" href="estiloemm.css">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   </head>
+   <body>
+      <div class="wrapper">
+         <div class="title-text">
+            <div class="title login">
+               Login Inicio 
+            </div>
+            <div class="title signup">
+              Registro
+            </div>
+         </div>
+         <div class="form-container">
+            <div class="slide-controls">
+               <input type="radio" name="slide" id="login" checked>
+               <input type="radio" name="slide" id="signup">
+               <label for="login" class="slide login">Login</label>
+               <label for="signup" class="slide signup">Registrar</label>
+               <div class="slider-tab"></div>
+            </div>
+            <div class="form-inner">
+               <form action="#" class="login">
+                  <div class="field">
+                     <input type="text" placeholder="correo electronico" required>
+                  </div>
+                  <div class="field">
+                     <input type="password" placeholder="contraseÃ±a" required>
+                  </div>
+                  <div class="pass-link">
+                     <a href="recuperar.html">Olvidaste contraseÃ±a?</a>
+                  </div>
+                  <div class="field btn">
+                     <div class="btn-layer"></div>
+                     <input type="submit" value="Login">
+                  </div>
+                  <div class="signup-link">
+                    No es un miembro? <a href="">Registrarse</a>
+                  </div>
+               </form>
+               <form action="#" class="signup">
+                  <div class="field">
+                     <input type="text" placeholder="correo electronico" required>
+                  </div>
+                  <div class="field">
+                     <input type="password" placeholder="contraseÃ±a" required>
+                  </div>
+                  <div class="field">
+                     <input type="password" placeholder="Confirmar contraseÃ±a" required>
+                  </div>
+                  <div class="field btn">
+                     <div class="btn-layer"></div>
+                     <input type="submit" value="Signup">
+                  </div>
+               </form>
+            </div>
+         </div>
+      </div>
+      <script>
+         const loginText = document.querySelector(".title-text .login");
+         const loginForm = document.querySelector("form.login");
+         const loginBtn = document.querySelector("label.login");
+         const signupBtn = document.querySelector("label.signup");
+         const signupLink = document.querySelector("form .signup-link a");
+         signupBtn.onclick = (()=>{
+           loginForm.style.marginLeft = "-50%";
+           loginText.style.marginLeft = "-50%";
+         });
+         loginBtn.onclick = (()=>{
+           loginForm.style.marginLeft = "0%";
+           loginText.style.marginLeft = "0%";
+         });
+         signupLink.onclick = (()=>{
+           signupBtn.click();
+           return false;
+         });
+      </script>
+   <!-- COPILOT_BACK_TO_GALLERY -->
+<style>
+  .copilot-back-home {
+    position: fixed;
+    right: 16px;
+    bottom: 16px;
+    z-index: 9999;
+    background: linear-gradient(135deg, #39a900, #2f8f00);
+    color: #ffffff;
+    text-decoration: none;
+    padding: 10px 14px;
+    border-radius: 999px;
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.24);
+    border: 1px solid rgba(255, 255, 255, 0.6);
+  }
+  .copilot-back-home:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.28);
+  }
+</style>
+<script>
+  (function () {
+    try {
+      var parts = window.location.pathname.replace(/\\/g, '/').split('/').filter(Boolean);
+      var idx = parts.findIndex(function (p) { return decodeURIComponent(p).toLowerCase() === 'ejemplos_html-css'; });
+      var href = '/galeria-ejemplos.html';
+
+      var link = document.createElement('a');
+      link.className = 'copilot-back-home';
+      link.href = href;
+      link.target = '_self';
+      link.textContent = 'Volver a ejemplos';
+      document.body.appendChild(link);
+    } catch (e) {
+      var fallback = document.createElement('a');
+      fallback.className = 'copilot-back-home';
+      fallback.href = '/galeria-ejemplos.html';
+      fallback.target = '_self';
+      fallback.textContent = 'Volver a ejemplos';
+      document.body.appendChild(fallback);
+    }
+  })();
+</script>
+</body>
+</html>

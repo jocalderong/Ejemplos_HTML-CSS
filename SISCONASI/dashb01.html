@@ -1,0 +1,166 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard del Sistema de InformaciÃ³n</title>
+    <link rel="stylesheet" href="css/styleDashb01.css">
+</head>
+<body class="container">
+    <header>
+        <div class="user-info">
+            <h3>Sistema de Control de Asistencia a Clases</h3>
+            <!-- <img src="img/Logo.png" alt="Your Logo" id="logo"> -->
+            <div class="right-header-items"> 
+                <span>Bienvenido, Juan PÃ©rez ðŸ•‘</span>
+                <button class="logout">Cerrar SesiÃ³n</button>
+            </div>
+        </div>
+    </header>
+
+    <div class="main-content">
+        <nav class="sidebar">
+            <img src="img/Logo.png" alt="Your Logo" id="logo">
+            <!-- <h2>MenÃº</h2><hr> -->
+            <ul>
+                <li><a href="#">Inicio</a></li>
+                <li><a href="#">Registro de Asistencia</a></li>
+                <li><a href="#">Reportes</a></li>
+                <li><a href="#">ConfiguraciÃ³n</a></li>
+                <li><a href="#">Soporte</a></li>
+            </ul>
+        </nav>
+
+        <main class="dashboard">
+            <section class="kpi-panel">
+                <h2>Usuarios en el Sistema</h2>
+                <div class="kpi">
+                    <div class="kpi-item">
+                        <h3>Total Usuarios</h3>
+                        <p>1,250</p>
+                    </div>
+                    <!-- <div class="kpi-item">
+                        <h3>Usuarios Activos</h3>
+                        <p>850</p>
+                    </div>
+                    <div class="kpi-item">
+                        <h3>Tasa de RetenciÃ³n</h3>
+                        <p>75%</p>
+                    </div> -->
+                </div>
+            </section>
+
+            <!-- <section class="charts">
+                <h2>GrÃ¡ficos de Rendimiento</h2>
+                <div class="chart-container">
+                    <canvas id="performanceChart"></canvas>
+                </div>
+            </section> -->
+
+            <section class="data-table">
+                <h2>Registro de Actividades</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Usuario</th>
+                            <th>Actividad</th>
+                            <th>Fecha</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>1</td>
+                            <td>Juan PÃ©rez</td>
+                            <td>Inicio de sesiÃ³n</td>
+                            <td>2024-11-15</td>
+                        </tr>
+                        <!-- MÃ¡s filas segÃºn sea necesario -->
+                    </tbody>
+                </table>
+            </section>
+
+            <section class="notifications">
+                <h2>Notificaciones</h2>
+                <p>No hay alertas recientes.</p> <!-- AquÃ­ se pueden agregar alertas dinÃ¡micas -->
+            </section>
+        </main>
+    </div>
+
+    <footer>
+        <div class="user-info">
+            <h6>&copy; 2024 PI-SISCONASIS. Todos los derechos reservados.</h6>
+            <div class="right-header-items"> 
+                <h6>Creado por PI-Colombia</h6>
+            </div>
+        </div>
+    </footer>
+
+<!-- COPILOT_BACK_TO_GALLERY -->
+<style>
+  .copilot-back-home {
+    position: fixed;
+    right: 16px;
+    bottom: 16px;
+    z-index: 9999;
+    background: linear-gradient(135deg, #39a900, #2f8f00);
+    color: #ffffff;
+    text-decoration: none;
+    padding: 10px 14px;
+    border-radius: 999px;
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.24);
+    border: 1px solid rgba(255, 255, 255, 0.6);
+  }
+  .copilot-back-home:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.28);
+  }
+</style>
+<script>
+  (function () {
+    try {
+      var parts = window.location.pathname.replace(/\\/g, '/').split('/').filter(Boolean);
+      var idx = parts.findIndex(function (p) { return decodeURIComponent(p).toLowerCase() === 'ejemplos_html-css'; });
+      var href = '/galeria-ejemplos.html';
+
+      var link = document.createElement('a');
+      link.className = 'copilot-back-home';
+      link.href = href;
+      link.target = '_self';
+      link.textContent = 'Volver a ejemplos';
+      document.body.appendChild(link);
+    } catch (e) {
+      var fallback = document.createElement('a');
+      fallback.className = 'copilot-back-home';
+      fallback.href = '/galeria-ejemplos.html';
+      fallback.target = '_self';
+      fallback.textContent = 'Volver a ejemplos';
+      document.body.appendChild(fallback);
+    }
+  })();
+</script>
+</body>
+</html>
+<!-- AquÃ­ puedes incluir scripts para grÃ¡ficos -->
+<!-- Ejemplo: Chart.js -->
+<!-- <script src="https://cdn.jsdelivr.net/npm/chart.js"></script> 
+<script> 
+    CÃ³digo para inicializar grÃ¡ficos con Chart.js
+    const ctx = document.getElementById('performanceChart').getContext('2d');
+    const performanceChart = new Chart(ctx, {
+        type: 'line',
+        data: {
+            labels: ['Enero', 'Febrero', 'Marzo', 'Abril', 'Mayo'],
+            datasets: [{
+                label: 'Rendimiento',
+                data: [12, 19, 3, 5, 2],
+                borderColor: 'rgba(75, 192, 192, 1)',
+                borderWidth: 1,
+                fill: false
+            }]
+        },
+    });
+</script> -->

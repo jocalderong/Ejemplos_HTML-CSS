@@ -1,0 +1,87 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Formulario</title>
+	<link rel="shortcut icon" href="imagenes/form.png" type="image/x-icon">
+	<link rel="stylesheet" href="css/boton.css">
+</head>
+<body>
+	<main class="cuerpo" style="background-image: url(imagenes/fondoFormulario.jpg); width: 100%; height: 100%; background-repeat: no-repeat; position: fixed;">
+		<form action="">
+			<h2>Formulario de Ejemplo HTML</h2>
+			<h4>Por favor diligencie el formulario en su totalidad.</h4>
+			<hr>
+
+			<p>Nombre:</p>
+			<input type="text" class="campoIngresa"> <br/>
+
+			<p>Correo electrÃ³nico:</p>
+			<input type="text" class="campoIngresa"> <br/>
+	
+<!--			<p>Asunto:</p>
+			<input type="text" class="campoIngresa"> <br/> -->
+
+			<p>Digite Password:</p>
+			<input type="password" class="campoIngresa">
+
+			<p>Mensaje:</p>
+			<textarea class="campoIngresa"></textarea> <br/>
+	
+			<p class="center-content">
+				<input type="submit" class="btn btn-rojo" value="Enviar Datos">
+			</p>
+
+		</form>
+	</main>
+<!-- COPILOT_BACK_TO_GALLERY -->
+<style>
+  .copilot-back-home {
+    position: fixed;
+    right: 16px;
+    bottom: 16px;
+    z-index: 9999;
+    background: linear-gradient(135deg, #39a900, #2f8f00);
+    color: #ffffff;
+    text-decoration: none;
+    padding: 10px 14px;
+    border-radius: 999px;
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.24);
+    border: 1px solid rgba(255, 255, 255, 0.6);
+  }
+  .copilot-back-home:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.28);
+  }
+</style>
+<script>
+  (function () {
+    try {
+      var parts = window.location.pathname.replace(/\\/g, '/').split('/').filter(Boolean);
+      var idx = parts.findIndex(function (p) { return decodeURIComponent(p).toLowerCase() === 'ejemplos_html-css'; });
+      var href = '/galeria-ejemplos.html';
+
+      var link = document.createElement('a');
+      link.className = 'copilot-back-home';
+      link.href = href;
+      link.target = '_self';
+      link.textContent = 'Volver a ejemplos';
+      document.body.appendChild(link);
+    } catch (e) {
+      var fallback = document.createElement('a');
+      fallback.className = 'copilot-back-home';
+      fallback.href = '/galeria-ejemplos.html';
+      fallback.target = '_self';
+      fallback.textContent = 'Volver a ejemplos';
+      document.body.appendChild(fallback);
+    }
+  })();
+</script>
+</body>
+</html>
+
+

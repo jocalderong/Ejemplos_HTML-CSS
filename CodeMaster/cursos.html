@@ -1,0 +1,98 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cursos - CodeMasters</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <h1>CodeMasters</h1>
+            <p>Tu camino hacia el cÃ³digo</p>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="cursos.html">Cursos</a></li>
+                <li><a href="nosotros.html">Nosotros</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="lista-cursos">
+            <h2>Nuestros Cursos</h2>
+            <div class="curso">
+                <h3>Curso de HTML y CSS</h3>
+                <p>Aprende a estructurar y diseÃ±ar pÃ¡ginas web. Incluye proyectos prÃ¡cticos para construir tu portafolio.</p>
+            </div>
+            <div class="curso">
+                <h3>Curso de JavaScript Avanzado</h3>
+                <p>Profundiza en JavaScript, frameworks como React y la creaciÃ³n de aplicaciones web dinÃ¡micas.</p>
+            </div>
+            <div class="curso">
+                <h3>Curso de Python BÃ¡sico</h3>
+                <p>Ideal para principiantes. Conoce la sintaxis, estructuras de control y desarrollo de programas sencillos.</p>
+            </div>
+            <div class="curso">
+                <h3>Curso de Bases de Datos</h3>
+                <p>Domina SQL y NoSQL para gestionar la informaciÃ³n de tus aplicaciones de forma eficiente y segura.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 CodeMasters. Todos los derechos reservados.</p>
+    </footer>
+
+<!-- COPILOT_BACK_TO_GALLERY -->
+<style>
+  .copilot-back-home {
+    position: fixed;
+    right: 16px;
+    bottom: 16px;
+    z-index: 9999;
+    background: linear-gradient(135deg, #39a900, #2f8f00);
+    color: #ffffff;
+    text-decoration: none;
+    padding: 10px 14px;
+    border-radius: 999px;
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.24);
+    border: 1px solid rgba(255, 255, 255, 0.6);
+  }
+  .copilot-back-home:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.28);
+  }
+</style>
+<script>
+  (function () {
+    try {
+      var parts = window.location.pathname.replace(/\\/g, '/').split('/').filter(Boolean);
+      var idx = parts.findIndex(function (p) { return decodeURIComponent(p).toLowerCase() === 'ejemplos_html-css'; });
+      var href = '/galeria-ejemplos.html';
+
+      var link = document.createElement('a');
+      link.className = 'copilot-back-home';
+      link.href = href;
+      link.target = '_self';
+      link.textContent = 'Volver a ejemplos';
+      document.body.appendChild(link);
+    } catch (e) {
+      var fallback = document.createElement('a');
+      fallback.className = 'copilot-back-home';
+      fallback.href = '/galeria-ejemplos.html';
+      fallback.target = '_self';
+      fallback.textContent = 'Volver a ejemplos';
+      document.body.appendChild(fallback);
+    }
+  })();
+</script>
+</body>
+</html>

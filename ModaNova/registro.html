@@ -1,0 +1,199 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <title>Registrate en nuestra plataforma</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<header>
+  <!-- Barra de navegacion -->  
+<div class="shadow p-2 mb-3 bg-body rounded">
+<nav class="nav nav-pills p-3 justify-content-center">
+
+  <a href="index.html" class="nav-link" aria-current="page"><img class="logo-modaNova" src="imagenes/logo-modaNova.png"></a>
+       <a href="index.html" class="nav-link p-3 text-black" aria-current="page" style="color: black;">Inicio</a>
+
+  <!-- Boton desplegable de productos para mujer -->
+  <li class="nav-item dropdown">
+      <a class="nav-link dropdown-toggle p-3" data-bs-toggle="dropdown" role="button" aria-expanded="false" style="color: black;">Mujer</a>
+      <ul class="dropdown-menu">
+          <li><a href="camisetas-mujer.html" class="dropdown-item">Camisetas / Blusas</a></li>
+          <li><a href="pantalones-shorts.html" class="dropdown-item">Pantalones / Shorts</a></li>
+          <li><a href="chaquetas-sueters.html" class="dropdown-item">Chaquetas / Sueters</a></li>
+          <li><a href="ropa-interior.html" class="dropdown-item">Ropa interior</a></li>
+          <li><a href="tenis-zapatos.html" class="dropdown-item">Tenis / Zapatos</a></li>
+      </ul>
+  </li>
+
+      <!-- Boton desplegable de productos para hombre -->
+  <li class="nav-item dropdown">
+      <a class="nav-link dropdown-toggle p-3" data-bs-toggle="dropdown" role="button" aria-expanded="false" style="color: black;">Hombre</a>
+      <ul class="dropdown-menu">
+          <li><a href="camisetas-polo-m.html" class="dropdown-item">Camisetas / Polo</a></li>
+          <li><a href="chaquetas-sueters-m.html" class="dropdown-item">Chaquetas / Sueters</a></li>
+          <li><a href="pantalones-pantalonetas-m.html" class="dropdown-item">Pantalones / Pantalonetas</a></li>
+          <li><a href="ropa-interior-m.html" class="dropdown-item">Ropa interior</a></li>
+          <li><a href="tenis-zapatos-m.html" class="dropdown-item">Tenis / Zapatos</a></li> 
+      </ul>
+  </li>
+
+      <!-- Boton desplegable de productos infantiles -->
+  <li class="nav-item dropdown">
+      <a class="nav-link dropdown-toggle p-3" data-bs-toggle="dropdown" role="button" aria-expanded="false" style="color: black;">Infantil</a>
+      <ul class="dropdown-menu">
+          <li><a href="camisetas-polo-i.html" class="dropdown-item">Camisetas / Polo</a></li>
+          <li><a href="chaquetas-sueters-i.html" class="dropdown-item">Chaquetas / Sueters</a></li>
+          <li><a href="pantalones-pantalonetas-i.html" class="dropdown-item">Pantalones</a></li>
+          <li><a href="ropa-interior-i.html" class="dropdown-item">Ropa interior</a></li>
+          <li><a href="tenis-zapatos-i.html" class="dropdown-item">Tenis / Zapatos</a></li> 
+      </ul>
+  </li>
+
+  <!-- Boton desplegable de accesorios -->
+  <li class="nav-item dropdown">
+      <a class="nav-link dropdown-toggle p-3" data-bs-toggle="dropdown" role="button" aria-expanded="false" style="color: black;">Accesorios</a>
+      <ul class="dropdown-menu">
+          <li><a href="aretes.html" class="dropdown-item">Aretes</a></li>
+          <li><a href="sombreros.html" class="dropdown-item">Sombreros</a></li>
+          <li><a href="manillas.html" class="dropdown-item">Manillas</a></li>
+          <li><a href="collares.html" class="dropdown-item">Collares</a></li>
+      </ul>
+  </li>
+
+  
+  <!-- Input search para buscar productos -->
+  <form class="d-flex justify-content-end">
+      <input class="form-control me-2" type="search" placeholder="Buscar" aria-label="Search">
+      <button class="btn btn-dark" type="submit">Buscar</button>
+    </form>
+
+  <!-- Icono de Usuario para entrar a formulario de inicio de sesion-->
+    <a href="iniciosesion.html" class="nav-link" aria-current="page"><img style="width: 30px; height:30px;" src="imagenes\icono-user.png"></a>
+  <!-- Icono de carrito para entrar a formulario de compras -->
+    <a href="#" class="nav-link" aria-current="page"><img style="width: 30px; height:30px;" src="imagenes\icono-carrito.png"></a>
+
+  </nav>
+</div>
+<!-- Fin de barra de navegacion -->
+</header>
+
+
+<body class="body2">
+
+<center>
+    <!-- Formulario de registro de usuario -->
+    <form method="post" action="#">
+        <section class="form-register">
+            <h4>Tienda de Ropa</h4>
+            <h3>Registrate en nuestra plataforma</h3>
+
+        <input name="name" class="inputs" type="text" placeholder="Ingrese su nombre completo." pattern="[a-z-A-Z- ]{8,30}" title="Ingrese solo letras, minimo 8 y maximo 30 caracteres." required>
+        <input name="email" class="inputs" type="email" placeholder="Ingrese su correo electronico." title="Ingrese un correo electronico valido" required>
+
+        <input name="fecha" class="inputs" type="date" placeholder="Ingrese su fecha de nacimiento (dia/mes/aÃ±o)." pattern="[0-9/0-9/0-3000]{1,30}" title="Ingrese su fecha de nacimiento." required>
+        
+        <select name="tipo-doc" class="inputs" type="text" placeholder="Ingrese su tipo de documento" title="Ingrese un tipo de documento valido." required>
+          <option value="selecciona">Selecciona tu tipo de documento</option>
+          <option value="TI">Tarjeta de identidad</option>
+          <option value="CC">Cedula de Ciudadania</option>
+          <option value="TE">Tarjeta de Extranjeria</option>
+          <option value="CE">Cedula de extranjeria</option>
+        </select>
+
+        <select name="ciudad" class="inputs" required>
+          <option value="selecciona">Selecciona tu ciudad de residencia</option>
+          <option value="bogota">BogotÃ¡</option>
+          <option value="cali">Cali</option>
+          <option value="medellin">Medellin</option>
+          <option value="barranquilla">Barranquilla</option>
+          <option value="cartagena">Cartagena</option>
+        </select>
+
+        <select name="ciudad" class="inputs" required>
+          <option value="selecciona">Selecciona tu genero</option>
+          <option value="bogota">Masculino</option>
+          <option value="bogota">Femenino</option>
+          <option value="bogota">No identificado</option>
+        </select>
+
+
+        <select name="metodo-pago" class="inputs" required>
+          <option value="selecciona">Selecciona tu metodo de pago</option>
+          <option value="bogota">Nequi</option>
+          <option value="bogota">Bancolombia</option>
+          <option value="bogota">PSE</option>
+        </select>
+
+        <input name="num-doc" class="inputs" type="num" placeholder="Ingrese su numero de documento." pattern="[1-9]{10}" title="Ingrese un numero de documento valido." required>
+        <input name="num" class="inputs" type="num" placeholder="Ingrese su numero telefonico." pattern="[0-9]{10}" title="Ingrese un numero de telefono valido" required>
+        <input name="password" class="inputs" type="password" placeholder="Ingrese su contraseÃ±a." pattern="[a-z-A-Z-1-9]{8,300}" title="Ingrese minimo 8 caracteres."required>
+        <input name="password" class="inputs" type="password" placeholder="Repita su contraseÃ±a" pattern="[a-z-A-Z-1-9]{8,300}" title="Ingrese minimo 8 caracteres."required>
+        <input class="boton3" type="submit" value="Registrarse" name="register">
+        <span>Â¿Ya tienes una cuenta? Ingresa <a href="iniciosesion.html" class="boton2">aquÃ­.</a></span>
+        </div>
+    </section>
+</form>
+
+</center>
+
+    
+
+<!-- Bootstrap Bundle with Popper -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+<!-- COPILOT_BACK_TO_GALLERY -->
+<style>
+  .copilot-back-home {
+    position: fixed;
+    right: 16px;
+    bottom: 16px;
+    z-index: 9999;
+    background: linear-gradient(135deg, #39a900, #2f8f00);
+    color: #ffffff;
+    text-decoration: none;
+    padding: 10px 14px;
+    border-radius: 999px;
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.24);
+    border: 1px solid rgba(255, 255, 255, 0.6);
+  }
+  .copilot-back-home:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.28);
+  }
+</style>
+<script>
+  (function () {
+    try {
+      var parts = window.location.pathname.replace(/\\/g, '/').split('/').filter(Boolean);
+      var idx = parts.findIndex(function (p) { return decodeURIComponent(p).toLowerCase() === 'ejemplos_html-css'; });
+      var href = '/galeria-ejemplos.html';
+
+      var link = document.createElement('a');
+      link.className = 'copilot-back-home';
+      link.href = href;
+      link.target = '_self';
+      link.textContent = 'Volver a ejemplos';
+      document.body.appendChild(link);
+    } catch (e) {
+      var fallback = document.createElement('a');
+      fallback.className = 'copilot-back-home';
+      fallback.href = '/galeria-ejemplos.html';
+      fallback.target = '_self';
+      fallback.textContent = 'Volver a ejemplos';
+      document.body.appendChild(fallback);
+    }
+  })();
+</script>
+</body>
+</html>
+
+<!-- Fin del codigo pagina web de tienda de ropa GAES 3 -->
+
+
+

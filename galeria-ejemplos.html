@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Galeria de Ejemplos HTML y CSS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-1: #f4fff0;
+      --bg-2: #f6fff8;
+      --card: rgba(255, 255, 255, 0.8);
+      --text: #132a13;
+      --muted: #34523b;
+      --accent: #39a900;
+      --accent-2: #1f6d01;
+      --border: rgba(57, 169, 0, 0.28);
+      --shadow: 0 18px 45px rgba(15, 23, 42, 0.12);
+      --radius: 18px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: "Space Grotesk", "Segoe UI", sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(circle at 12% 18%, rgba(57, 169, 0, 0.2), transparent 36%),
+        radial-gradient(circle at 80% 10%, rgba(31, 109, 1, 0.16), transparent 42%),
+        linear-gradient(135deg, var(--bg-1), var(--bg-2));
+      min-height: 100vh;
+    }
+
+    .noise {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      background-image: radial-gradient(rgba(15, 23, 42, 0.08) 0.45px, transparent 0.45px);
+      background-size: 8px 8px;
+      opacity: 0.2;
+      z-index: 0;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 34px 18px 46px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .hero {
+      background: linear-gradient(125deg, rgba(57, 169, 0, 0.95), rgba(31, 109, 1, 0.94));
+      color: #f8fafc;
+      border-radius: calc(var(--radius) + 8px);
+      padding: 28px 24px;
+      box-shadow: var(--shadow);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      animation: riseIn 0.7s ease;
+    }
+
+    .hero-top {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 10px;
+      flex-wrap: wrap;
+    }
+
+    .sena-logo {
+      width: 58px;
+      height: 58px;
+      border-radius: 14px;
+      background: rgba(255, 255, 255, 0.92);
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      box-shadow: 0 6px 16px rgba(15, 23, 42, 0.2);
+      object-fit: contain;
+      padding: 8px;
+    }
+
+    .hero-top small {
+      display: block;
+      color: #ecfccb;
+      font-size: 0.8rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      font-weight: 700;
+      margin-top: 3px;
+    }
+
+    h1 {
+      margin: 0 0 10px;
+      font-family: "Sora", "Trebuchet MS", sans-serif;
+      font-size: clamp(1.8rem, 3vw, 2.6rem);
+      letter-spacing: 0.3px;
+    }
+
+    .subtitle {
+      margin: 0;
+      max-width: 760px;
+      color: #e2e8f0;
+      line-height: 1.55;
+      font-size: 1rem;
+    }
+
+    .top-controls {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+      margin-top: 18px;
+    }
+
+    .search-input {
+      width: 100%;
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      border-radius: 12px;
+      font-size: 0.95rem;
+      padding: 12px 14px;
+      outline: none;
+      color: #0f172a;
+      background: rgba(255, 255, 255, 0.96);
+      transition: box-shadow 0.18s ease, transform 0.18s ease;
+    }
+
+    .search-input:focus {
+      box-shadow: 0 0 0 3px rgba(57, 169, 0, 0.27);
+      transform: translateY(-1px);
+    }
+
+    .stats {
+      margin-top: 8px;
+      font-size: 0.95rem;
+      color: #dbeafe;
+    }
+
+    .filters {
+      margin-top: 18px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .chip {
+      border: 1px solid var(--border);
+      background: rgba(255, 255, 255, 0.7);
+      color: var(--accent);
+      border-radius: 999px;
+      padding: 8px 12px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: transform 0.2s ease, background-color 0.2s ease;
+      font-family: "Space Grotesk", sans-serif;
+    }
+
+    .chip:hover {
+      transform: translateY(-2px);
+      background: rgba(255, 255, 255, 0.95);
+    }
+
+    .chip.active {
+      background: var(--accent);
+      color: #f8fafc;
+      border-color: transparent;
+    }
+
+    .grid {
+      margin-top: 20px;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 14px;
+    }
+
+    .card {
+      background: var(--card);
+      backdrop-filter: blur(8px);
+      border: 1px solid rgba(255, 255, 255, 0.75);
+      border-radius: var(--radius);
+      padding: 16px;
+      box-shadow: 0 8px 24px rgba(30, 41, 59, 0.08);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      transform: translateY(10px);
+      opacity: 0;
+      animation: cardIn 0.45s ease forwards;
+    }
+
+    .card h3 {
+      margin: 0;
+      font-size: 1.06rem;
+      line-height: 1.35;
+      font-family: "Sora", sans-serif;
+    }
+
+    .card p {
+      margin: 0;
+      color: var(--muted);
+      line-height: 1.5;
+      font-size: 0.92rem;
+      min-height: 56px;
+    }
+
+    .meta {
+      margin-top: auto;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .tag {
+      background: rgba(57, 169, 0, 0.12);
+      border: 1px solid rgba(57, 169, 0, 0.24);
+      color: #1f6d01;
+      font-size: 0.75rem;
+      border-radius: 10px;
+      padding: 4px 8px;
+      font-weight: 600;
+    }
+
+    .actions {
+      margin-top: 4px;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 8px;
+    }
+
+    .btn {
+      border: 0;
+      border-radius: 11px;
+      padding: 9px 10px;
+      font-weight: 700;
+      cursor: pointer;
+      text-decoration: none;
+      text-align: center;
+      font-size: 0.88rem;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .btn-open {
+      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+      color: #f8fafc;
+      box-shadow: 0 7px 18px rgba(57, 169, 0, 0.3);
+    }
+
+    .site-footer {
+      margin: 18px auto 24px;
+      max-width: 1200px;
+      padding: 0 18px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .site-footer p {
+      margin: 0;
+      background: rgba(255, 255, 255, 0.84);
+      border: 1px solid rgba(15, 118, 110, 0.2);
+      border-radius: 14px;
+      box-shadow: 0 10px 22px rgba(15, 23, 42, 0.08);
+      padding: 14px 16px;
+      text-align: center;
+      color: #0f172a;
+      line-height: 1.5;
+      font-size: 0.94rem;
+      font-weight: 500;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+    }
+
+    .empty {
+      margin-top: 20px;
+      text-align: center;
+      color: #334155;
+      font-weight: 600;
+      display: none;
+    }
+
+    @keyframes riseIn {
+      from {
+        opacity: 0;
+        transform: translateY(12px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes cardIn {
+      to {
+        transform: translateY(0);
+        opacity: 1;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .hero {
+        padding: 22px 18px;
+      }
+
+      .actions {
+        grid-template-columns: 1fr;
+      }
+
+      .card p {
+        min-height: auto;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="noise"></div>
+  <main class="container">
+    <section class="hero">
+      <div class="hero-top">
+        <img class="sena-logo" src="logoSena.png" alt="Logo del SENA">
+        <div>
+          <h1>Galeria de Ejemplos HTML + CSS</h1>
+          <small>Servicio Nacional de Aprendizaje - SENA</small>
+        </div>
+      </div>
+      <p class="subtitle">
+        Explora todos los ejercicios de esta carpeta en un solo lugar. Cada tarjeta incluye una explicacion corta y botones para abrir el ejemplo.
+      </p>
+      <div class="top-controls">
+        <input id="search" class="search-input" type="search" placeholder="Buscar por nombre, carpeta o tipo de ejemplo...">
+      </div>
+      <p class="stats" id="stats"></p>
+    </section>
+
+    <section class="filters" id="filters"></section>
+    <section class="grid" id="grid"></section>
+    <p class="empty" id="empty">No hay resultados con ese filtro. Prueba otro termino.</p>
+  </main>
+
+  <footer class="site-footer">
+    <p>Esta página fue creada por el Ing. José Omar Calderón G. con Copilot GitHub en mayo de 2026.</p>
+  </footer>
+
+  <script>
+    const examples = [
+      "BancoBogota-Pirata/index.html",
+      "CodeMaster/cursos.html",
+      "CodeMaster/electroShop.html",
+      "CodeMaster/index.html",
+      "CodeMaster/nosotros.html",
+      "cursos/index.html",
+      "ejemHTML/prueba.html",
+      "ejemHTML/Ejem_FlexBoxHtml/index.html",
+      "Ejemplos/animar/animar.html",
+      "Ejemplos/animar/animarBordes.html",
+      "Ejemplos/background/index.html",
+      "Ejemplos/botones/index.html",
+      "Ejemplos/Columnas/columnas.html",
+      "Ejemplos/Columnas/columnas2.html",
+      "Ejemplos/degradado/index.html",
+      "Ejemplos/Ejercicio 1/index.html",
+      "Ejemplos/Formulario/formulario.html",
+      "Ejemplos/Formulario/formularioBase.html",
+      "Ejemplos/Formulario-de-Registro-2/index.html",
+      "Ejemplos/Formulario28/index.html",
+      "Ejemplos/FormularioOK/login/index.html",
+      "Ejemplos/Formulario_de_registro/index.html",
+      "Ejemplos/Formulario_de_registro/index2.html",
+      "Ejemplos/Fuentes/index.html",
+      "Ejemplos/imagenFondo/imagenFondo.html",
+      "Ejemplos/LogIn_HTML/login.html",
+      "Ejemplos/menus/menu1.html",
+      "Ejemplos/Sitio web 1/index.html",
+      "Ejemplos/Sombras/index.html",
+      "Ejemplos/Tabla/index.html",
+      "Ejemplos/Tienda-online/index.html",
+      "Ejemplos/Transformaciones3D/index.html",
+      "Ejemplos/Transiciones/ejemplo1.html",
+      "Error-404/404.html",
+      "error404/index.html",
+      "Error_404/index.html",
+      "Formulario28/index.html",
+      "FormularioContacto/index.html",
+      "FormularioRegistro/index.html",
+      "Limonada/index.html",
+      "LogIn/login.html",
+      "Login_Recupera_Error/error500.html",
+      "Login_Recupera_Error/proyecto.html",
+      "Login_Recupera_Error/recuperar.html",
+      "ModaNova/aretes.html",
+      "ModaNova/camisetas-mujer.html",
+      "ModaNova/camisetas-polo-i.html",
+      "ModaNova/camisetas-polo-m.html",
+      "ModaNova/chaquetas-sueters-i.html",
+      "ModaNova/chaquetas-sueters-m.html",
+      "ModaNova/chaquetas-sueters.html",
+      "ModaNova/collares.html",
+      "ModaNova/error-404.html",
+      "ModaNova/error-500.html",
+      "ModaNova/index.html",
+      "ModaNova/iniciosesion.html",
+      "ModaNova/manillas.html",
+      "ModaNova/pantalones-pantalonetas-i.html",
+      "ModaNova/pantalones-pantalonetas-m.html",
+      "ModaNova/pantalones-shorts.html",
+      "ModaNova/recuperar-contraseña.html",
+      "ModaNova/registro.html",
+      "ModaNova/ropa-interior-i.html",
+      "ModaNova/ropa-interior-m.html",
+      "ModaNova/ropa-interior.html",
+      "ModaNova/sombreros.html",
+      "ModaNova/tenis-zapatos-i.html",
+      "ModaNova/tenis-zapatos-m.html",
+      "ModaNova/tenis-zapatos.html",
+      "Nike/index.html",
+      "Ropa_Interior/carrito.html",
+      "Ropa_Interior/contacto.html",
+      "Ropa_Interior/ejemplo13.html",
+      "Ropa_Interior/Index.html",
+      "Ropa_Interior/pagos.html",
+      "Ropa_Interior/ventas.html",
+      "SISCONASI/dashb01.html",
+      "SISCONASI/index.html",
+      "Slider/index.html"
+    ];
+
+    const keywordRules = [
+      {
+        keys: ["formulario", "registro", "contacto", "login", "iniciosesion", "recuperar"],
+        text: "Ejemplo enfocado en captura de datos, validacion visual y estructura de formularios de usuario."
+      },
+      {
+        keys: ["404", "500", "error"],
+        text: "Demostracion de una pagina de error personalizada para mejorar la experiencia del usuario."
+      },
+      {
+        keys: ["botones"],
+        text: "Muestra estilos y comportamientos de botones con enfasis en estados y apariencia."
+      },
+      {
+        keys: ["degradado", "background", "imagenfondo", "fondo"],
+        text: "Prueba visual de fondos, texturas o degradados para crear ambientes atractivos."
+      },
+      {
+        keys: ["animar", "transiciones", "transformaciones"],
+        text: "Ejercicio de movimiento y efectos usando animaciones, transiciones o transformaciones CSS."
+      },
+      {
+        keys: ["tabla", "columnas", "flex", "grid"],
+        text: "Ejemplo de distribucion de contenido y organizacion de elementos en secciones o columnas."
+      },
+      {
+        keys: ["tienda", "shop", "modanova", "ropa", "nike", "carrito", "pagos", "ventas"],
+        text: "Componente o pagina relacionada con interfaces comerciales y catalogos de productos."
+      },
+      {
+        keys: ["fuentes", "sombras"],
+        text: "Practica de estilo tipografico y efectos visuales para mejorar la jerarquia del diseno."
+      }
+    ];
+
+    const categoryAliases = {
+      "ejemplos": "Ejercicios",
+      "modanova": "ModaNova",
+      "ropa_interior": "Ropa Interior",
+      "login_recupera_error": "Login y Errores",
+      "codemaster": "CodeMaster",
+      "formulariocontacto": "Formularios",
+      "formularioregistro": "Formularios",
+      "formulario28": "Formularios",
+      "error-404": "Errores",
+      "error_404": "Errores",
+      "error404": "Errores"
+    };
+
+    const state = {
+      query: "",
+      category: "Todos"
+    };
+
+    function cleanLabel(value) {
+      return value
+        .replace(/\.html$/i, "")
+        .replace(/[-_]/g, " ")
+        .replace(/\b\w/g, (char) => char.toUpperCase());
+    }
+
+    function inferDescription(path) {
+      const lower = path.toLowerCase();
+
+      for (const rule of keywordRules) {
+        if (rule.keys.some((key) => lower.includes(key))) {
+          return rule.text;
+        }
+      }
+
+      return "Ejemplo practico para estudiar estructura HTML y estilos CSS aplicados en un caso concreto.";
+    }
+
+    function inferCategory(path) {
+      const folder = path.split("/")[0].toLowerCase();
+      return categoryAliases[folder] || cleanLabel(folder);
+    }
+
+    function buildModel(path) {
+      const parts = path.split("/");
+      const file = parts[parts.length - 1];
+      const parent = parts[parts.length - 2] || "";
+
+      return {
+        path,
+        title: cleanLabel(file === "index.html" ? parent || parts[0] : file),
+        category: inferCategory(path),
+        folder: parts.slice(0, -1).join("/"),
+        description: inferDescription(path)
+      };
+    }
+
+    const model = examples.map(buildModel).sort((a, b) => a.title.localeCompare(b.title, "es"));
+
+    const grid = document.getElementById("grid");
+    const search = document.getElementById("search");
+    const stats = document.getElementById("stats");
+    const filters = document.getElementById("filters");
+    const empty = document.getElementById("empty");
+
+    function renderFilters() {
+      const categories = ["Todos", ...new Set(model.map((item) => item.category))].sort((a, b) => a.localeCompare(b, "es"));
+
+      filters.innerHTML = "";
+      categories.forEach((name) => {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "chip" + (state.category === name ? " active" : "");
+        btn.textContent = name;
+        btn.addEventListener("click", () => {
+          state.category = name;
+          renderFilters();
+          renderCards();
+        });
+        filters.appendChild(btn);
+      });
+    }
+
+    function getFiltered() {
+      const query = state.query.trim().toLowerCase();
+
+      return model.filter((item) => {
+        const byCategory = state.category === "Todos" || item.category === state.category;
+        const byText = !query || [item.title, item.folder, item.path, item.description, item.category]
+          .join(" ")
+          .toLowerCase()
+          .includes(query);
+
+        return byCategory && byText;
+      });
+    }
+
+    function cardTemplate(item, index) {
+      return `
+        <article class="card" style="animation-delay:${Math.min(index * 0.02, 0.32)}s">
+          <h3>${item.title}</h3>
+          <p>${item.description}</p>
+          <div class="meta">
+            <span class="tag">${item.category}</span>
+            <span class="tag">${item.folder || "Raiz"}</span>
+          </div>
+          <div class="actions">
+            <a class="btn btn-open" href="${item.path}" target="_self" rel="noopener">Abrir ejemplo</a>
+          </div>
+        </article>
+      `;
+    }
+
+    function renderCards() {
+      const filtered = getFiltered();
+      stats.textContent = `Mostrando ${filtered.length} de ${model.length} ejemplos.`;
+      empty.style.display = filtered.length ? "none" : "block";
+      grid.innerHTML = filtered.map(cardTemplate).join("");
+    }
+
+    search.addEventListener("input", (event) => {
+      state.query = event.target.value;
+      renderCards();
+    });
+
+    renderFilters();
+    renderCards();
+  </script>
+</body>
+</html>
