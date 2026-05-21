@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -11,7 +11,7 @@
     <div class="d-flex align-items-center justify-content-center vh-100">
         <div class="text-center">
             <h1 class="display-1 fw-bold">ERROR 500</h1>
-            <p class="fs-2"> <span class="text-danger">Â¡Oooops!</span> Ha ocurrido un error interno en el servidor</p>
+            <p class="fs-2"> <span class="text-danger">¡Oooops!</span> Ha ocurrido un error interno en el servidor</p>
             <a href="index.html" class="btn btn-dark m-3 p-3 fs-5">Volver a inicio</a>
             <br>
             <img src="imagenes/img-error-500.png" alt="error500">
@@ -45,7 +45,7 @@
     try {
       var parts = window.location.pathname.replace(/\\/g, '/').split('/').filter(Boolean);
       var idx = parts.findIndex(function (p) { return decodeURIComponent(p).toLowerCase() === 'ejemplos_html-css'; });
-      var href = '/galeria-ejemplos.html';
+      var href = '/index.html';
 
       var link = document.createElement('a');
       link.className = 'copilot-back-home';
@@ -56,7 +56,7 @@
     } catch (e) {
       var fallback = document.createElement('a');
       fallback.className = 'copilot-back-home';
-      fallback.href = '/galeria-ejemplos.html';
+      fallback.href = '/index.html';
       fallback.target = '_self';
       fallback.textContent = 'Volver a ejemplos';
       document.body.appendChild(fallback);

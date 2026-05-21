@@ -1,9 +1,9 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>CodeMasters - Escuela de ProgramaciÃ³n</title>
+    <title>CodeMasters - Escuela de Programación</title>
     <link rel="stylesheet" href="css/estilos.css">
 </head>
 <body>
@@ -11,7 +11,7 @@
     <header>
         <div class="logo">
             <h1>CodeMasters</h1>
-            <p>Tu camino hacia el cÃ³digo</p>
+            <p>Tu camino hacia el código</p>
         </div>
         <nav>
             <ul>
@@ -25,8 +25,8 @@
 
     <main>
         <section class="bienvenida">
-            <h2>Â¡Aprende a Programar de Cero a Experto!</h2>
-            <p>En CodeMasters, ofrecemos cursos de programaciÃ³n para todos los niveles, desde principiantes hasta avanzados. Nuestra metodologÃ­a prÃ¡ctica te prepara para el mundo laboral real.</p>
+            <h2>¡Aprende a Programar de Cero a Experto!</h2>
+            <p>En CodeMasters, ofrecemos cursos de programación para todos los niveles, desde principiantes hasta avanzados. Nuestra metodología práctica te prepara para el mundo laboral real.</p>
             <a href="cursos.html" class="boton-principal">Ver Cursos</a>
         </section>
 
@@ -34,15 +34,15 @@
             <h3>Cursos Destacados</h3>
             <div class="card">
                 <h4>Desarrollo Web con HTML y CSS</h4>
-                <p>El primer paso para crear sitios web asombrosos. Aprende los fundamentos del diseÃ±o y la estructura.</p>
+                <p>El primer paso para crear sitios web asombrosos. Aprende los fundamentos del diseño y la estructura.</p>
             </div>
             <div class="card">
-                <h4>IntroducciÃ³n a JavaScript</h4>
-                <p>AÃ±ade interactividad a tus pÃ¡ginas web. Domina el lenguaje de programaciÃ³n mÃ¡s popular del mundo.</p>
+                <h4>Introducción a JavaScript</h4>
+                <p>Añade interactividad a tus páginas web. Domina el lenguaje de programación más popular del mundo.</p>
             </div>
             <div class="card">
                 <h4>Python para Ciencia de Datos</h4>
-                <p>Explora el mundo de los datos con uno de los lenguajes mÃ¡s versÃ¡tiles. Ideal para el anÃ¡lisis y la automatizaciÃ³n.</p>
+                <p>Explora el mundo de los datos con uno de los lenguajes más versátiles. Ideal para el análisis y la automatización.</p>
             </div>
         </section>
     </main>
@@ -79,7 +79,7 @@
     try {
       var parts = window.location.pathname.replace(/\\/g, '/').split('/').filter(Boolean);
       var idx = parts.findIndex(function (p) { return decodeURIComponent(p).toLowerCase() === 'ejemplos_html-css'; });
-      var href = '/galeria-ejemplos.html';
+      var href = '/index.html';
 
       var link = document.createElement('a');
       link.className = 'copilot-back-home';
@@ -90,7 +90,7 @@
     } catch (e) {
       var fallback = document.createElement('a');
       fallback.className = 'copilot-back-home';
-      fallback.href = '/galeria-ejemplos.html';
+      fallback.href = '/index.html';
       fallback.target = '_self';
       fallback.textContent = 'Volver a ejemplos';
       document.body.appendChild(fallback);

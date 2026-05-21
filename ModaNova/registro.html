@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -94,7 +94,7 @@
         <input name="name" class="inputs" type="text" placeholder="Ingrese su nombre completo." pattern="[a-z-A-Z- ]{8,30}" title="Ingrese solo letras, minimo 8 y maximo 30 caracteres." required>
         <input name="email" class="inputs" type="email" placeholder="Ingrese su correo electronico." title="Ingrese un correo electronico valido" required>
 
-        <input name="fecha" class="inputs" type="date" placeholder="Ingrese su fecha de nacimiento (dia/mes/aÃ±o)." pattern="[0-9/0-9/0-3000]{1,30}" title="Ingrese su fecha de nacimiento." required>
+        <input name="fecha" class="inputs" type="date" placeholder="Ingrese su fecha de nacimiento (dia/mes/año)." pattern="[0-9/0-9/0-3000]{1,30}" title="Ingrese su fecha de nacimiento." required>
         
         <select name="tipo-doc" class="inputs" type="text" placeholder="Ingrese su tipo de documento" title="Ingrese un tipo de documento valido." required>
           <option value="selecciona">Selecciona tu tipo de documento</option>
@@ -106,7 +106,7 @@
 
         <select name="ciudad" class="inputs" required>
           <option value="selecciona">Selecciona tu ciudad de residencia</option>
-          <option value="bogota">BogotÃ¡</option>
+          <option value="bogota">Bogotá</option>
           <option value="cali">Cali</option>
           <option value="medellin">Medellin</option>
           <option value="barranquilla">Barranquilla</option>
@@ -130,10 +130,10 @@
 
         <input name="num-doc" class="inputs" type="num" placeholder="Ingrese su numero de documento." pattern="[1-9]{10}" title="Ingrese un numero de documento valido." required>
         <input name="num" class="inputs" type="num" placeholder="Ingrese su numero telefonico." pattern="[0-9]{10}" title="Ingrese un numero de telefono valido" required>
-        <input name="password" class="inputs" type="password" placeholder="Ingrese su contraseÃ±a." pattern="[a-z-A-Z-1-9]{8,300}" title="Ingrese minimo 8 caracteres."required>
-        <input name="password" class="inputs" type="password" placeholder="Repita su contraseÃ±a" pattern="[a-z-A-Z-1-9]{8,300}" title="Ingrese minimo 8 caracteres."required>
+        <input name="password" class="inputs" type="password" placeholder="Ingrese su contraseña." pattern="[a-z-A-Z-1-9]{8,300}" title="Ingrese minimo 8 caracteres."required>
+        <input name="password" class="inputs" type="password" placeholder="Repita su contraseña" pattern="[a-z-A-Z-1-9]{8,300}" title="Ingrese minimo 8 caracteres."required>
         <input class="boton3" type="submit" value="Registrarse" name="register">
-        <span>Â¿Ya tienes una cuenta? Ingresa <a href="iniciosesion.html" class="boton2">aquÃ­.</a></span>
+        <span>¿Ya tienes una cuenta? Ingresa <a href="iniciosesion.html" class="boton2">aquí.</a></span>
         </div>
     </section>
 </form>
@@ -172,7 +172,7 @@
     try {
       var parts = window.location.pathname.replace(/\\/g, '/').split('/').filter(Boolean);
       var idx = parts.findIndex(function (p) { return decodeURIComponent(p).toLowerCase() === 'ejemplos_html-css'; });
-      var href = '/galeria-ejemplos.html';
+      var href = '/index.html';
 
       var link = document.createElement('a');
       link.className = 'copilot-back-home';
@@ -183,7 +183,7 @@
     } catch (e) {
       var fallback = document.createElement('a');
       fallback.className = 'copilot-back-home';
-      fallback.href = '/galeria-ejemplos.html';
+      fallback.href = '/index.html';
       fallback.target = '_self';
       fallback.textContent = 'Volver a ejemplos';
       document.body.appendChild(fallback);

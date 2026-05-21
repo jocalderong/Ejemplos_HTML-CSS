@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="es">
 <head>
     <meta charset="UTF-8">
@@ -11,7 +11,7 @@
     <header>
         <div class="logo">
             <h1>CodeMasters</h1>
-            <p>Tu camino hacia el cÃ³digo</p>
+            <p>Tu camino hacia el código</p>
         </div>
         <nav>
             <ul>
@@ -27,19 +27,19 @@
             <h2>Nuestros Cursos</h2>
             <div class="curso">
                 <h3>Curso de HTML y CSS</h3>
-                <p>Aprende a estructurar y diseÃ±ar pÃ¡ginas web. Incluye proyectos prÃ¡cticos para construir tu portafolio.</p>
+                <p>Aprende a estructurar y diseñar páginas web. Incluye proyectos prácticos para construir tu portafolio.</p>
             </div>
             <div class="curso">
                 <h3>Curso de JavaScript Avanzado</h3>
-                <p>Profundiza en JavaScript, frameworks como React y la creaciÃ³n de aplicaciones web dinÃ¡micas.</p>
+                <p>Profundiza en JavaScript, frameworks como React y la creación de aplicaciones web dinámicas.</p>
             </div>
             <div class="curso">
-                <h3>Curso de Python BÃ¡sico</h3>
+                <h3>Curso de Python Básico</h3>
                 <p>Ideal para principiantes. Conoce la sintaxis, estructuras de control y desarrollo de programas sencillos.</p>
             </div>
             <div class="curso">
                 <h3>Curso de Bases de Datos</h3>
-                <p>Domina SQL y NoSQL para gestionar la informaciÃ³n de tus aplicaciones de forma eficiente y segura.</p>
+                <p>Domina SQL y NoSQL para gestionar la información de tus aplicaciones de forma eficiente y segura.</p>
             </div>
         </section>
     </main>
@@ -76,7 +76,7 @@
     try {
       var parts = window.location.pathname.replace(/\\/g, '/').split('/').filter(Boolean);
       var idx = parts.findIndex(function (p) { return decodeURIComponent(p).toLowerCase() === 'ejemplos_html-css'; });
-      var href = '/galeria-ejemplos.html';
+      var href = '/index.html';
 
       var link = document.createElement('a');
       link.className = 'copilot-back-home';
@@ -87,7 +87,7 @@
     } catch (e) {
       var fallback = document.createElement('a');
       fallback.className = 'copilot-back-home';
-      fallback.href = '/galeria-ejemplos.html';
+      fallback.href = '/index.html';
       fallback.target = '_self';
       fallback.textContent = 'Volver a ejemplos';
       document.body.appendChild(fallback);

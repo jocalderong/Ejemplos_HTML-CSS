@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -14,7 +14,7 @@ background-size: cover;">
     <div class="d-flex align-items-center justify-content-center vh-100">
         <div class="text-center">
             <strong><h1 class="display-1 fw-bold text-black">ERROR 404</h1></strong>
-            <strong><p class="fs-2 text-white"> <span class="text-danger">Â¡Uy!</span> Pagina no encontrada.</p></strong>
+            <strong><p class="fs-2 text-white"> <span class="text-danger">¡Uy!</span> Pagina no encontrada.</p></strong>
             <strong><p class="fs-1 text-black">La pagina que estas buscando no existe.</p></strong>
             <strong></strong><a href="index.html" class="btn btn-dark m-3 p-3 fs-5">Volver a inicio</a></strong>
             <br>
@@ -48,7 +48,7 @@ background-size: cover;">
     try {
       var parts = window.location.pathname.replace(/\\/g, '/').split('/').filter(Boolean);
       var idx = parts.findIndex(function (p) { return decodeURIComponent(p).toLowerCase() === 'ejemplos_html-css'; });
-      var href = '/galeria-ejemplos.html';
+      var href = '/index.html';
 
       var link = document.createElement('a');
       link.className = 'copilot-back-home';
@@ -59,7 +59,7 @@ background-size: cover;">
     } catch (e) {
       var fallback = document.createElement('a');
       fallback.className = 'copilot-back-home';
-      fallback.href = '/galeria-ejemplos.html';
+      fallback.href = '/index.html';
       fallback.target = '_self';
       fallback.textContent = 'Volver a ejemplos';
       document.body.appendChild(fallback);

@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -16,7 +16,7 @@
                 <!-- label - Representa una leyenda o etiqueta para un elemento en una interfaz de usuario -->
                 <label for="nombre">Nombres y Apellidos:</label>
                 <!-- Elemento input - Recibr datos del usuario de acuerdo al tipo (type) que se use 
-                input TEXT - Crea un campo de texto bÃ¡sico de una sola lÃ­nea   -->
+                input TEXT - Crea un campo de texto básico de una sola línea   -->
                 <input type="text" id="nombre" name="nombApel"> 
 
             </form>
@@ -53,7 +53,7 @@
     try {
       var parts = window.location.pathname.replace(/\\/g, '/').split('/').filter(Boolean);
       var idx = parts.findIndex(function (p) { return decodeURIComponent(p).toLowerCase() === 'ejemplos_html-css'; });
-      var href = '/galeria-ejemplos.html';
+      var href = '/index.html';
 
       var link = document.createElement('a');
       link.className = 'copilot-back-home';
@@ -64,7 +64,7 @@
     } catch (e) {
       var fallback = document.createElement('a');
       fallback.className = 'copilot-back-home';
-      fallback.href = '/galeria-ejemplos.html';
+      fallback.href = '/index.html';
       fallback.target = '_self';
       fallback.textContent = 'Volver a ejemplos';
       document.body.appendChild(fallback);

@@ -1,8 +1,8 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="es-CO">
 <head>
   <meta charset="UTF-8">
-  <title>PÃ¡gina de Pagos</title>
+  <title>Página de Pagos</title>
   <link rel="stylesheet" href="css/estilo.css">
 </head>
 <body>
@@ -21,22 +21,22 @@
 		</div>
     </nav>
   <main>
-    <h1>PÃ¡gina de Pagos</h1>
+    <h1>Página de Pagos</h1>
     <form>
       <h2>Datos de Pago</h2>
       <label for="nombre-tarjeta">Nombre en la Tarjeta:</label>
       <input type="text" id="nombre-tarjeta" name="nombre-tarjeta">
-      <label for="numero-tarjeta">NÃºmero de Tarjeta:</label>
+      <label for="numero-tarjeta">Número de Tarjeta:</label>
       <input type="text" id="numero-tarjeta" name="numero-tarjeta">
-      <label for="fecha-expiracion">Fecha de ExpiraciÃ³n:</label>
+      <label for="fecha-expiracion">Fecha de Expiración:</label>
       <input type="text" id="fecha-expiracion" name="fecha-expiracion">
-      <label for="codigo-seguridad">CÃ³digo de Seguridad:</label>
+      <label for="codigo-seguridad">Código de Seguridad:</label>
       <input type="text" id="codigo-seguridad" name="codigo-seguridad">
       
-      <h2>MÃ©todo de Pago</h2>
-      <label for="metodo-pago">Selecciona un mÃ©todo de pago:</label>
+      <h2>Método de Pago</h2>
+      <label for="metodo-pago">Selecciona un método de pago:</label>
       <select id="metodo-pago" name="metodo-pago">
-        <option value="tarjeta">Tarjeta de CrÃ©dito</option>
+        <option value="tarjeta">Tarjeta de Crédito</option>
         <option value="pse">PSE</option>
         <option value="nequi">Nequi</option>
       </select>
@@ -45,7 +45,7 @@
       <p>Si seleccionaste PSE o Nequi, ingresa los datos correspondientes:</p>
       <label for="nombre-banco">Nombre del Banco:</label>
       <input type="text" id="nombre-banco" name="nombre-banco">
-      <label for="numero-cuenta">NÃºmero de Cuenta:</label>
+      <label for="numero-cuenta">Número de Cuenta:</label>
       <input type="text" id="numero-cuenta" name="numero-cuenta">
       <label for="tipo-cuenta">Tipo de Cuenta:</label>
       <select id="tipo-cuenta" name="tipo-cuenta">
@@ -82,7 +82,7 @@
     try {
       var parts = window.location.pathname.replace(/\\/g, '/').split('/').filter(Boolean);
       var idx = parts.findIndex(function (p) { return decodeURIComponent(p).toLowerCase() === 'ejemplos_html-css'; });
-      var href = '/galeria-ejemplos.html';
+      var href = '/index.html';
 
       var link = document.createElement('a');
       link.className = 'copilot-back-home';
@@ -93,7 +93,7 @@
     } catch (e) {
       var fallback = document.createElement('a');
       fallback.className = 'copilot-back-home';
-      fallback.href = '/galeria-ejemplos.html';
+      fallback.href = '/index.html';
       fallback.target = '_self';
       fallback.textContent = 'Volver a ejemplos';
       document.body.appendChild(fallback);

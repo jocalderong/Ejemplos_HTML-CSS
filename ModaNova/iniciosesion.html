@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -91,14 +91,14 @@
                 <h3>Ingresa en la plataforma</h3>
     
             <input name="email" class="inputs" type="email" placeholder="Ingrese su correo electronico." title="Ingrese un correo electronico valido" required>
-            <input name="password" class="inputs" type="password" placeholder="Ingrese su contraseÃ±a." pattern="[a-z-A-Z-1-9]{8,100}" title="Ingrese minimo 8 caracteres." required>
+            <input name="password" class="inputs" type="password" placeholder="Ingrese su contraseña." pattern="[a-z-A-Z-1-9]{8,100}" title="Ingrese minimo 8 caracteres." required>
             <input class="boton3" type="submit" value="Ingresar" name="iniciarsesion">
             <br>
             <br>
-            <span>Â¿Aun no tienes una cuenta? Registrate <a href="registro.html" class="boton2">aquÃ­.</a></span>
+            <span>¿Aun no tienes una cuenta? Registrate <a href="registro.html" class="boton2">aquí.</a></span>
             <br>
             <br>
-            <span>Si olvidaste tu contraseÃ±a, recuperala <a href="recuperar-contraseÃ±a.html" class="boton2">aquÃ­.</a></span>
+            <span>Si olvidaste tu contraseña, recuperala <a href="recuperar-contraseña.html" class="boton2">aquí.</a></span>
             <br>
         </section>
     </form>
@@ -136,7 +136,7 @@
     try {
       var parts = window.location.pathname.replace(/\\/g, '/').split('/').filter(Boolean);
       var idx = parts.findIndex(function (p) { return decodeURIComponent(p).toLowerCase() === 'ejemplos_html-css'; });
-      var href = '/galeria-ejemplos.html';
+      var href = '/index.html';
 
       var link = document.createElement('a');
       link.className = 'copilot-back-home';
@@ -147,7 +147,7 @@
     } catch (e) {
       var fallback = document.createElement('a');
       fallback.className = 'copilot-back-home';
-      fallback.href = '/galeria-ejemplos.html';
+      fallback.href = '/index.html';
       fallback.target = '_self';
       fallback.textContent = 'Volver a ejemplos';
       document.body.appendChild(fallback);
@@ -166,7 +166,7 @@
       <!-- Menu #1 del footer -->
       <div class="col-xs-12 col-md-6 col-lg-3">
         <p class="h3">Tienda de Ropa GAES3</p>
-        <p class="text-seconday">BogÃ³ta, Colombia</p>
+        <p class="text-seconday">Bogóta, Colombia</p>
       </div>
 
       <!-- Menu #2 del footer -->
@@ -189,7 +189,7 @@
       </div>
 
       <div class="col-xs-12 pt-4">
-        <p class="text-white text-center">Copyright - All rights reserved Â© 2023</p>
+        <p class="text-white text-center">Copyright - All rights reserved © 2023</p>
       </div>
 
     </div>

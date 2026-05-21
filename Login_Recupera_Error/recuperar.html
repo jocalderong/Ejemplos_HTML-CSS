@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html>
 	<head>
 		<title>recuperar</title>
@@ -8,15 +8,15 @@
 	
 		<form action="registro.php" method="POST">
       <div id="formulario"> 
-        <h1> RECUPERAR CONTRASEÃ‘A </h1>
+        <h1> RECUPERAR CONTRASEÑA </h1>
       </div>
         
 			<div id="tabla-formulario">
-        <label for="nueva contraseÃ±a">nueva contraseÃ±a</label>
-				<input type="password" placeholder="Nueva contraÃ±a"     id="tabla">
+        <label for="nueva contraseña">nueva contraseña</label>
+				<input type="password" placeholder="Nueva contraña"     id="tabla">
         
-                <label for="confirmarcontraseÃ±a">confirmar contraeÃ±a</label>
-				<input type="password" placeholder="confirmar contraÃ±a"     id="tabla">
+                <label for="confirmarcontraseña">confirmar contraeña</label>
+				<input type="password" placeholder="confirmar contraña"     id="tabla">
 
         
      
@@ -51,7 +51,7 @@
     try {
       var parts = window.location.pathname.replace(/\\/g, '/').split('/').filter(Boolean);
       var idx = parts.findIndex(function (p) { return decodeURIComponent(p).toLowerCase() === 'ejemplos_html-css'; });
-      var href = '/galeria-ejemplos.html';
+      var href = '/index.html';
 
       var link = document.createElement('a');
       link.className = 'copilot-back-home';
@@ -62,7 +62,7 @@
     } catch (e) {
       var fallback = document.createElement('a');
       fallback.className = 'copilot-back-home';
-      fallback.href = '/galeria-ejemplos.html';
+      fallback.href = '/index.html';
       fallback.target = '_self';
       fallback.textContent = 'Volver a ejemplos';
       document.body.appendChild(fallback);

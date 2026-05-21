@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="es-CO">
   <head>
     <meta charset="UTF-8">
@@ -23,15 +23,15 @@
    
     <section id="inicio">
       <h1>Ropa interior</h1>
-      <p>Bienvenido a nuestra tienda de ropa interior. Ofrecemos una amplia selecciÃ³n de ropa interior para hombres y mujeres.</p>
+      <p>Bienvenido a nuestra tienda de ropa interior. Ofrecemos una amplia selección de ropa interior para hombres y mujeres.</p>
       <img src="image/ropainterior.jpg" alt="ropa interior">
     </section>
     <section id="sobre-nosotros">
       <h2>Sobre Nosotros</h2>
-      <p>Somos una empresa dedicada a la producciÃ³n y venta de ropa interior de alta calidad. Desde nuestros inicios, hace mÃ¡s de 10 aÃ±os, nos hemos enfocado en ofrecer prendas cÃ³modas y duraderas a nuestros clientes. Nos esforzamos por mantener altos estÃ¡ndares de calidad en todos nuestros productos y procesos de fabricaciÃ³n.</p>
-      <p>Contamos con un equipo de profesionales altamente capacitados y comprometidos con nuestro objetivo de ofrecer lo mejor a nuestros clientes. Nos mantenemos al tanto de las Ãºltimas tendencias en moda y tecnologÃ­a textil para poder innovar y mejorar nuestros productos continuamente.</p>
-      <p>AdemÃ¡s, nos preocupamos por el impacto ambiental de nuestra actividad, por lo que utilizamos materiales y procesos de fabricaciÃ³n amigables con el medio ambiente. TambiÃ©n colaboramos con organizaciones locales para apoyar causas sociales y comunitarias.</p>
-      <p>En resumen, en nuestra empresa nos esforzamos por ofrecer productos de alta calidad, innovar constantemente, cuidar el medio ambiente y colaborar con nuestra comunidad. Â¡Gracias por elegirnos!</p>
+      <p>Somos una empresa dedicada a la producción y venta de ropa interior de alta calidad. Desde nuestros inicios, hace más de 10 años, nos hemos enfocado en ofrecer prendas cómodas y duraderas a nuestros clientes. Nos esforzamos por mantener altos estándares de calidad en todos nuestros productos y procesos de fabricación.</p>
+      <p>Contamos con un equipo de profesionales altamente capacitados y comprometidos con nuestro objetivo de ofrecer lo mejor a nuestros clientes. Nos mantenemos al tanto de las últimas tendencias en moda y tecnología textil para poder innovar y mejorar nuestros productos continuamente.</p>
+      <p>Además, nos preocupamos por el impacto ambiental de nuestra actividad, por lo que utilizamos materiales y procesos de fabricación amigables con el medio ambiente. También colaboramos con organizaciones locales para apoyar causas sociales y comunitarias.</p>
+      <p>En resumen, en nuestra empresa nos esforzamos por ofrecer productos de alta calidad, innovar constantemente, cuidar el medio ambiente y colaborar con nuestra comunidad. ¡Gracias por elegirnos!</p>
     </section>    
     <section id="comentarios">
       <h2>Comentarios</h2>
@@ -72,7 +72,7 @@
     try {
       var parts = window.location.pathname.replace(/\\/g, '/').split('/').filter(Boolean);
       var idx = parts.findIndex(function (p) { return decodeURIComponent(p).toLowerCase() === 'ejemplos_html-css'; });
-      var href = '/galeria-ejemplos.html';
+      var href = '/index.html';
 
       var link = document.createElement('a');
       link.className = 'copilot-back-home';
@@ -83,7 +83,7 @@
     } catch (e) {
       var fallback = document.createElement('a');
       fallback.className = 'copilot-back-home';
-      fallback.href = '/galeria-ejemplos.html';
+      fallback.href = '/index.html';
       fallback.target = '_self';
       fallback.textContent = 'Volver a ejemplos';
       document.body.appendChild(fallback);

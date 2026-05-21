@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <title>Curso de HTML + CSS!</title>
@@ -11,13 +11,13 @@
             <nav>
                 <a href="#somos-proya">Quienes Somos</a>
                 <a href="#nuestros-programas">Nuestros Programas</a>
-                <a href="#caracteristicas">CaracterÃ­sticas</a>
+                <a href="#caracteristicas">Características</a>
             </nav>
         </div>
     </header>
 
     <section id="hero">
-        <h1>AprendÃ© HTML + CSS <br>de 0 a 100 hoy mismo</h1>
+        <h1>Aprendé HTML + CSS <br>de 0 a 100 hoy mismo</h1>
         <button>EMPIEZA YA!</button>
     </section>
 
@@ -37,7 +37,7 @@
             <h2>Nuestros Cursos</h2>
             <div class="programas">
                 <div class="carta">
-                    <h3>DiseÃ±ar en <br>HTML5 + CSS3</h3>
+                    <h3>Diseñar en <br>HTML5 + CSS3</h3>
                     <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nesciunt vero corporis incidunt saepe qui commodi quasi neque veniam quam, aspernatur est beatae maxime animi sed reiciendis mollitia ducimus veritatis repellendus?</p>
                     <button>+ Info</button>
                 </div>
@@ -58,17 +58,17 @@
     <section id="caracteristicas">
         <div class="container">
             <ul>
-                <li>âœ”ï¸ 100% online</li>
-                <li>âœ”ï¸ Flexibilidad de horarios</li>
-                <li>âœ”ï¸ Soporte 1:1</li>
-                <li>âœ”ï¸ Asistencia financiera</li>
+                <li>✔️ 100% online</li>
+                <li>✔️ Flexibilidad de horarios</li>
+                <li>✔️ Soporte 1:1</li>
+                <li>✔️ Asistencia financiera</li>
             </ul>
         </div>
     </section>
 
     <section id="final">
         <h2>Listo para empezar?</h2>
-        <button>EMPIEZÃ YA!</button>
+        <button>EMPIEZÁ YA!</button>
     </section>
 
     <footer>
@@ -104,7 +104,7 @@
     try {
       var parts = window.location.pathname.replace(/\\/g, '/').split('/').filter(Boolean);
       var idx = parts.findIndex(function (p) { return decodeURIComponent(p).toLowerCase() === 'ejemplos_html-css'; });
-      var href = '/galeria-ejemplos.html';
+      var href = '/index.html';
 
       var link = document.createElement('a');
       link.className = 'copilot-back-home';
@@ -115,7 +115,7 @@
     } catch (e) {
       var fallback = document.createElement('a');
       fallback.className = 'copilot-back-home';
-      fallback.href = '/galeria-ejemplos.html';
+      fallback.href = '/index.html';
       fallback.target = '_self';
       fallback.textContent = 'Volver a ejemplos';
       document.body.appendChild(fallback);

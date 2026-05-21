@@ -1,7 +1,7 @@
-﻿<html lang="en" dir="ltr">
+<html lang="en" dir="ltr">
    <head>
       <meta charset="utf-8">
-      <title>Formulario de inicio de sesiÃ³n y registro en HTML | CodigoMaster</title>
+      <title>Formulario de inicio de sesión y registro en HTML | CodigoMaster</title>
       <link rel="stylesheet" href="estiloemm.css">
       <meta name="viewport" content="width=device-width, initial-scale=1.0">
    </head>
@@ -29,10 +29,10 @@
                      <input type="text" placeholder="correo electronico" required>
                   </div>
                   <div class="field">
-                     <input type="password" placeholder="contraseÃ±a" required>
+                     <input type="password" placeholder="contraseña" required>
                   </div>
                   <div class="pass-link">
-                     <a href="recuperar.html">Olvidaste contraseÃ±a?</a>
+                     <a href="recuperar.html">Olvidaste contraseña?</a>
                   </div>
                   <div class="field btn">
                      <div class="btn-layer"></div>
@@ -47,10 +47,10 @@
                      <input type="text" placeholder="correo electronico" required>
                   </div>
                   <div class="field">
-                     <input type="password" placeholder="contraseÃ±a" required>
+                     <input type="password" placeholder="contraseña" required>
                   </div>
                   <div class="field">
-                     <input type="password" placeholder="Confirmar contraseÃ±a" required>
+                     <input type="password" placeholder="Confirmar contraseña" required>
                   </div>
                   <div class="field btn">
                      <div class="btn-layer"></div>
@@ -107,7 +107,7 @@
     try {
       var parts = window.location.pathname.replace(/\\/g, '/').split('/').filter(Boolean);
       var idx = parts.findIndex(function (p) { return decodeURIComponent(p).toLowerCase() === 'ejemplos_html-css'; });
-      var href = '/galeria-ejemplos.html';
+      var href = '/index.html';
 
       var link = document.createElement('a');
       link.className = 'copilot-back-home';
@@ -118,7 +118,7 @@
     } catch (e) {
       var fallback = document.createElement('a');
       fallback.className = 'copilot-back-home';
-      fallback.href = '/galeria-ejemplos.html';
+      fallback.href = '/index.html';
       fallback.target = '_self';
       fallback.textContent = 'Volver a ejemplos';
       document.body.appendChild(fallback);
